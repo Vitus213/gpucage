@@ -1,0 +1,12 @@
+[package]
+name = "gpucage-hook"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "gpucage"
+crate-type = ["cdylib"]
+
+[dependencies]
+gpucage-common = { path = "../gpucage-common" }

@@ -1,0 +1,8 @@
+/target
+**/*.rs.bk
+*.profraw
+*.nsys-rep
+*.ncu-rep
+.env
+.direnv/
+result
